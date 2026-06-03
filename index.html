@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="She Can Foundation empowers women and girls through education, support, and opportunity.">
+  <meta name="keywords" content="She Can Foundation, NGO, women empowerment, volunteer, education, community support">
+  <meta name="author" content="She Can Foundation">
+  <meta name="theme-color" content="#e76f51">
+  <meta property="og:title" content="She Can Foundation">
+  <meta property="og:description" content="Empowering women and girls through education, support, and opportunity.">
+  <meta property="og:type" content="website">
+  <title>She Can Foundation | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div data-include="header"></div>
+
+  <main id="main-content">
+    <section class="hero section-reveal" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Women’s empowerment • Community action • Hope</p>
+          <h1>Building brighter futures for women and girls.</h1>
+          <p class="hero-text">
+            She Can Foundation is a community-driven NGO committed to education, support,
+            and opportunity. We help women and girls grow with confidence, skill, and dignity.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#about">Learn More</a>
+            <button class="button button-secondary" type="button" data-open-modal>
+              Join Us / Volunteer
+            </button>
+          </div>
+          <ul class="hero-highlights" aria-label="Key highlights">
+            <li>Education support</li>
+            <li>Skill building</li>
+            <li>Community outreach</li>
+          </ul>
+        </div>
+
+        <div class="hero-card" aria-hidden="true">
+          <div class="hero-stat">
+            <span class="hero-stat-number">01</span>
+            <span class="hero-stat-text">A simple mission with real impact</span>
+          </div>
+          <div class="hero-stat hero-stat-alt">
+            <span class="hero-stat-number">02</span>
+            <span class="hero-stat-text">A welcoming space for volunteers</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section-reveal" id="about">
+      <div class="container about-grid">
+        <div class="section-heading">
+          <p class="eyebrow">About Us</p>
+          <h2>Why She Can Foundation exists</h2>
+        </div>
+
+        <div class="about-content">
+          <p>
+            She Can Foundation believes that every woman and girl deserves the chance to learn,
+            lead, and live with confidence. Our work focuses on creating practical support systems
+            that remove barriers and open doors to new opportunities.
+          </p>
+          <p>
+            We aim to build a stronger community through education, awareness, mentorship, and
+            participation. By working closely with volunteers, local partners, and supporters, we
+            create programs that encourage growth and self-reliance.
+          </p>
+          <p>
+            Our mission is simple: empower women and girls to realize their potential and help them
+            thrive in every part of life. Together, we can create change that lasts.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="image-banner section-reveal" id="impact-image" aria-label="Women and girls empowerment banner">
+      <div class="image-banner-overlay">
+        <div class="container image-banner-content">
+          <p class="eyebrow eyebrow-light">Community in action</p>
+          <h2>Support that feels hopeful, practical, and human.</h2>
+          <p>
+            We focus on care, confidence, and opportunity so that every initiative makes a real
+            difference in everyday life.
+          </p>
+        </div>
+      </div>
+      <img
+        src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1600&q=80"
+        alt="A diverse group of women smiling together in a bright community setting"
+        class="banner-image"
+      >
+    </section>
+  </main>
+
+  <div class="modal" hidden data-modal>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" aria-label="Close modal" data-close-modal>&times;</button>
+      <h2 id="modal-title">Join She Can Foundation</h2>
+      <p>Leave your email and we will keep you updated about volunteer opportunities.</p>
+
+      <form class="modal-form" id="volunteer-form">
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+        <button class="button button-primary button-full" type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <div data-include="footer"></div>
+  <script src="script.js"></script>
+</body>
+</html>
